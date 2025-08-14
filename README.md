@@ -1,4 +1,3 @@
-````markdown
 # ToDo OOP — Gestor de Tareas en Python como proyecto de la materia Programación para el curso propedeútico para ingresar a la Maestría en Inteligencia Artificial
 
 Aplicación de escritorio para gestionar tareas, desarrollada en **Python** con **POO** (Programación Orientada a Objetos) y **Tkinter** como interfaz gráfica.  
